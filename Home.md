@@ -30,6 +30,7 @@ Asiakas haluaa, ettää sovelluksella on seuraavat perusominaisuudet:
 3. Sovelluksen pitää näyttää paikkakunnan sääennuste seuravalle 5:lle vuorokaudelle.
 4. Käyttäjän on voitava määritellä itse sähköhinnan "kipuraja", jonka yli menevien tuntien pitää erottua selkeästi
 5. Sovelluksen pitää kerätää historiatiedot lämpötilasta, tuulesta ja sähkön tuntihinnasta ja niitä pitää voida selata
+6. Sovelluksen kohderyhmään kuuluvat eri ikäiset käyttäjät, sitä ei ole lähtökohtaisesti suunniteltu diginatiiveille, vaan oletetaan, että käyttäjät eivät tunne esim. tunne älylaitteissa käyttäviä eleitä. Niille voidaan rakentaa tuki, mutta sovellusta on voitava käyttää myös pelkien painikkeiden avulla.
 
 
 
