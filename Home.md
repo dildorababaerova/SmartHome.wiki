@@ -6,9 +6,9 @@ Sovellus koostuu Web-sivustosta, joka näyttää sähkön tuntihinnat seuraavan 
 
 | Linkki | Kuvaus |
 | --- |--- |
-|(https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki)|Perustietoja Node-pohjaisen API:n rakentamiseen|
-|||
-|||
-|||
-|||
-|||
+|https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki|Perustietoja Node-pohjaisen API:n rakentamiseen|
+|https://github.com/MikaVainio/Huoltotietokanta/wiki|Wikisivuilla joitakin hyödyllisiä linkkejä tukisivuihin|
+|https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm|Tutoriaali Express-kirjaston käyttämisestä Node.js-palvelimessa|
+|https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm|Node.js- ja Express-kirjastojen esittely MDN:n sivustolla|
+| --- | --- |
+
