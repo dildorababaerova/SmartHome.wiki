@@ -12,3 +12,25 @@ Sovellus koostuu Web-sivustosta, joka näyttää sähkön tuntihinnat seuraavan 
 |https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm|Node.js- ja Express-kirjastojen esittely MDN:n sivustolla|
 
 
+##Tietokantapalvelin
+Asiakas käyttää ennestään PostgreSQL-palvelinta, joten sovelluksen tietokannaksi tulee PostgreSQL 14.
+| Linkki | Sisältö |
+| --- | --- |
+
+## Välityspalvelin
+Asiakkaalla on käytössä Linux-pohjainen NGINX-palvelin, joka toimii reverse proxy tilassa ja välittää varsinaisen web-palvelemen tiedot asiakasohjelmistölle.
+| Linkki | Sisältö |
+| --- | --- |
+
+
+#  Asiakasvaatimukset
+Asiakas haluaa, ettää sovelluksella on seuraavat perusominaisuudet:
+1. Sovellusta voidaan käyttää erillaisella laitteilla. Sää ja sähkön hintatietoja tutkitaan useimmiten älypuhelimen näytöltä. Myöhemmin on tarkoitus lanseerata tabletilta käyttävä älykotisovellus. Satunnaisesti sovellusta käytetään myös tietokonelta. Varsinaisesta kotiautomaatiosta huolehditaan Raspberry Pi -mikro-ohjaimen avulla.
+2. Sovelluksen pitää näyttää sänkön hinta seuraavalle 24h jaksolle. Tiedot julkaistetaan päivittäin klo.12.00
+3. Sovelluksen pitää näyttää paikkakunnan sääennuste seuravalle 5:lle vuorokaudelle.
+4. Käyttäjän on voitava määritellä itse sähköhinnan "kipuraja", jonka yli menevien tuntien pitää erottua selkeästi
+5. Sovelluksen pitää kerätää historiatiedot lämpötilasta, tuulesta ja sähkön tuntihinnasta ja niitä pitää voida selata
+
+
+
+
