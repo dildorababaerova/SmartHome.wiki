@@ -6,7 +6,7 @@ Sovellus koostuu Web-sivustosta, joka näyttää sähkön tuntihinnat seuraavan 
 
 | Linkki | Kuvaus |
 | --- |--- |
-|![](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki)|Perustietoja Node-pohjaisen API:n rakentamiseen|
+|(https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki)|Perustietoja Node-pohjaisen API:n rakentamiseen|
 |||
 |||
 |||
